@@ -1,0 +1,65 @@
+
+:root {
+    --primary: #000000;
+    --secondary: #3e2723;
+    --accent: #c49a6c;
+}
+
+/* BANNER */
+.banner {
+    height: 100vh;
+    background:
+        linear-gradient(rgba(103, 101, 80, 0.6), rgba(0,0,0,0.6)),
+        url("A plate of steak with a side of vegetables and a sauce on it.jfif");
+    background-size: cover;
+    background-position: center;
+    background-image: url(tokodress.jpg);
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--secondary);
+}
+
+/* CARD */
+.card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-title {
+    color: var(--primary);
+}
+
+.footer {
+    background-color: var(--secondary);
+}
+
+.footer .social-icon {
+    font-size: 1.6rem;
+    color: var(--accent);
+    transition: .3s;
+}
+
+.footer .social-icon:hover {
+    color: #ab1414;
+}
+
+.text-kafe,
+.text-nav-bawah,
+.text-kontak {
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: none;
+}

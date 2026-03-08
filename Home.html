@@ -1,0 +1,301 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MyResto</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Lightbox CSS (pakai CDN saja, jangan double) -->
+    <link href="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/css/lightbox.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="sandal.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm py-3">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">My Lumine Boutiqe</a>
+
+        <div class="collapse navbar-collapse">
+            <span class="navbar-text text-warning me-auto ms-3 d-none d-lg-block">
+                Anda Puas, Kami Bahagia ❤️
+            </span>
+
+            <div class="collapse navbar-collapse"id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <a class="nav-link active" href="#home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="Produk.html">Produk</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="keranjang">Keranjang</a>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- BANNER -->
+<section id="home" class="container-fluid banner d-flex align-items-center">
+    <div class="container text-center text-light">
+        <h2 class="display-5" style="color: black;">Welcome in My Lumine Boutiqe</h2>
+        <h3 class="fs-4" style="color: black;">What do you to buy in my shop?</h3>
+    </div>
+</section>
+
+<!-- PRODUK -->
+<section id="produk" class="container-fluid py-5">
+    <div class="container">
+        <div class="row">
+
+            <!-- KATEGORI -->
+            <div class="col-md-4 col-lg-3 mb-4">
+                <h4>Kategori</h4>
+                <ul class="list-group">
+                    <li class="list-group-item active">Semua</li>
+                    <li class="list-group-item">Evening Gown</li>
+                    <li class="list-group-item">Party Dress</li>
+                    <li class="list-group-item">Bridessmaid Dress</li>
+                    <li class="list-group-item">Coktail Dress</li>
+                </ul>
+            </div>
+
+            <!-- PRODUK LIST -->
+            <div class="col-md-8 col-lg-9">
+                <h4 class="text-center mb-4">PRODUK</h4>
+                <div class="row g-4">
+
+                    <!-- CARD TEMPLATE -->
+                    
+                    <!-- Sandal Unisex -->
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <a href="eveninggown.jpg" data-lightbox="produk" data-title="Ribeye">
+                                <img src="eveninggown.jpg" class="card-img-top" alt="Ribeye">
+                            </a>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Midnight Satin Evening Gown</h5>
+                                <p class="card-text">Gaun satin elegan kilau lembut<br>Rp 1.200.000</p>
+                                <a href="#" class="btn btn-primary mt-auto">Buy</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sandal Anak -->
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <a href="royalvelvet.jpg" data-lightbox="produk" data-title="Beef Wellington">
+                                <img src="royalvelvet.jpg" class="card-img-top" alt="Beef Wellington">
+                            </a>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Royal Velvet Evening Gown</h5>
+                                <p class="card-text">Gaun velvet mewah dengan sentuhan klasik<br>Rp 1.500.000</p>
+                                <a href="#" class="btn btn-primary mt-auto">Buy</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- sandal perempuan -->
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <a href="floralparty.jpg" data-lightbox="produk" data-title="Ramen">
+                                <img src="floralparty.jpg" class="card-img-top" alt="Ramen">
+                            </a>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Floral Party Dress</h5>
+                                <p class="card-text">Dress bunga manis dan feminim<br>Rp 1.200.000</p>
+                                <a href="#" class="btn btn-primary mt-auto">Buy</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sandal Kulit Cewek -->
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <a href="miniparty.jpg" data-lightbox="produk" data-title="Chicken Katsu">
+                                <img src="miniparty.jpg" class="card-img-top" alt="Chicken Katsu">
+                            </a>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Sparkle Mini Party Dress</h5>
+                                <p class="card-text">Dress mini berkilau untuk tampilan chic<br>Rp 1.500.000</p>
+                                <a href="#" class="btn btn-primary mt-auto">Buy</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sandal Kulit -->
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <a href="chicpartydress.jpg" data-lightbox="produk" data-title="Chicken Steak">
+                                <img src="chicpartydress.jpg" class="card-img-top" alt="Chicken Steak">
+                            </a>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Chic Ribbon Party Dress</h5>
+                                <p class="card-text">Dress stylish dengan pita cantik<br>Rp 1.300.000</p>
+                                <a href="#" class="btn btn-primary mt-auto">Buy</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- terlaris -->
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <a href="elegantchiffondress.jpg" data-lightbox="produk" data-title="Udon">
+                                <img src="elegantchiffondress.jpg" class="card-img-top" alt="Udon">
+                            </a>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Elegant Chiffon Bridesmaid Dress</h5>
+                                <p class="card-text">Gaun chiffon ringan dan anggun<br>Rp 1.250.000</p>
+                                <a href="#" class="btn btn-primary mt-auto">Buy</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sandal Sport -->
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <a href="pastelharmony.jpg" data-lightbox="produk" data-title="Rice Bowl">
+                                <img src="pastelharmony.jpg" class="card-img-top" alt="Rice Bowl">
+                            </a>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Pastel Harmony Bridesmaid Dress</h5>
+                                <p class="card-text">Dress pastel lembut dan romantis<br>Rp 1.250.000</p>
+                                <a href="#" class="btn btn-primary mt-auto">Buy</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Selop Flat -->
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <a href="coktaildress.jpg" data-lightbox="produk" data-title="Sushi">
+                                <img src="coktaildress.jpg" class="card-img-top" alt="Sushi">
+                            </a>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Classic Black Cocktail Dress</h5>
+                                <p class="card-text">Dress hitam simpel dan classy<br>Rp 1.350.000</p>
+                                <a href="#" class="btn btn-primary mt-auto">Buy</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Meatball -->
+                    <div class="col-md-4">
+                        <div class="card h-100">
+                            <a href="redcoktail.jpg" data-lightbox="produk" data-title="Meatball">
+                                <img src="redcoktail.jpg" class="card-img-top" alt="Meatball">
+                            </a>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Red Lace Cocktail Dress</h5>
+                                <p class="card-text">Dress renda merah elegan<br>Rp 1.350.000</p>
+                                <a href="#" class="btn btn-primary mt-auto">Buy</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Pagination -->
+<nav aria-label="Page navigation">
+  <ul class="pagination justify-content-center">
+    <li class="page-item active"><a class="page-link" href="#">1</a></li>
+    <li class="page-item"><a class="page-link" href="#">2</a></li>
+    <li class="page-item"><a class="page-link" href="#">Next</a></li>
+  </ul>
+</nav>
+
+<!-- footer & suscribe buka-->
+<div class="container-fluid py-5 footer">
+    <div class="container">
+
+       
+        <h5 class="text-center text-light mb-3">Temui Kami</h5>
+
+        <div class="d-flex justify-content-center mb-5" style="gap: 70px">
+            <a href="https://facebook.com/username" target="_blank" class="social-icon">
+                <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://instagram.com/username" target="_blank" class="social-icon">
+                <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://twitter.com/username" target="_blank" class="social-icon">
+                 <i class="bi bi-twitter-x"></i>
+            </a>
+            <a href="https://youtube.com/@username" target="_blank" class="social-icon">
+                <i class="bi bi-youtube"></i>
+            </a>
+        </div>
+
+        <!-- Subscribe -->
+        <h5 class="text-center text-light mb-1">Subscribe</h5>
+        <p class="text-center text-muted mb-3">untuk informasi tentang promo</p>
+
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="input-group">
+                    <input type="email" class="form-control" placeholder="Ketikkan Email">
+                    <button class="btn btn-warning text-light">Subscribe</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+<footer class=" text-light py-4" style="background-color: bisque;">
+    <div class="container">
+
+        <div class="row text-center text-md-start">
+
+            <div class="col-md-4 mb-3 mb-md-0">
+                <h5 class="fw-bold">LumineBoutiqe Style</h5>
+                <p class="text-kafe">LumineBoutiqe, nyaman, dan terjangkau untuk semua kalangan.</p>
+            </div>
+
+            <div class="col-md-4 mb-3 mb-md-0">
+                <h6 class="fw-bold mb-3">Navigasi</h6>
+                <ul class="list-unstyled">
+                    <li><a href="home.html" class="text-nav-bawah">Home</a></li>
+                    <li><a href="home.html" class="text-nav-bawah">Promo</a></li>
+                </ul>
+            </div>
+            
+            <div class="col-md-4">
+                <h6 class="fw-bold mb-3">Kontak</h6>
+                <ul class="text-kontak">
+                    <li class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i>Jl.No.123,Mojokerto</li>
+                    <li class="mb-1"><i class="bi bi-telephone-fill me-2"></i>+62 812 3456 7890</li>
+                    <li><i class="bi bi-envelope-fill me-2"></i>lumineboutiqe@email.com</li>
+                </ul>
+            </div>
+        </div>
+        <hr class="border-secondary mt-4 mb-3">
+        <p class="text-center text-muted small mb-0">
+            &copy; 2025 Lumine Style. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+<!-- footer & suscribe tutup -->
+<!-- Lightbox JS -->
+<script src="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/js/lightbox-plus-jquery.min.js"></script>
+
+<!-- Bootstrap JS -->
+<script src="js/bootstrap.bundle.js"></script>
+
+</body>
+</html>
